@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>0ms</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 8rem;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    position: relative;
+    animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+    0% { text-shadow: 5px 0 red, -5px 0 cyan; }
+    20% { text-shadow: -5px 0 red, 5px 0 cyan; }
+    40% { text-shadow: 5px 0 cyan, -5px 0 red; }
+    60% { text-shadow: -5px 0 cyan, 5px 0 red; }
+    80% { text-shadow: 5px 0 red, -5px 0 cyan; }
+    100% { text-shadow: 0 0 20px white; }
+}
+</style>
+</head>
+
+<body>
+<h1>0ms</h1>
+</body>
+</html>
